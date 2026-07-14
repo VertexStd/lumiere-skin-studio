@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAF7F2;
+  --surface: #FFFFFF;
+  --text: #1F2937;
+  --text-body: #374151;
+  --line: #E5E7EB;
+  --nav-bg: rgba(250, 247, 242, 0.86);
+  --card-shadow: 0 1px 2px rgba(31, 41, 55, 0.04);
+  --card-shadow-hover: 0 24px 48px -20px rgba(31, 41, 55, 0.18);
+}
+
+.dark {
+  --bg: #15181c;
+  --surface: #1c2026;
+  --text: #F5F1E9;
+  --text-body: #C7CCD3;
+  --line: #2c3138;
+  --nav-bg: rgba(21, 24, 28, 0.86);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --card-shadow-hover: 0 24px 48px -20px rgba(0, 0, 0, 0.6);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-body);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #C8A96A;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: #C8A96A;
+  display: inline-block;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.scroll-track {
+  animation: scroll-left 32s linear infinite;
+}
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.sweep-ring {
+  stroke-dasharray: 6 550;
+  animation: sweep 7s linear infinite;
+}
+@keyframes sweep {
+  to { stroke-dashoffset: -1000; }
+}
