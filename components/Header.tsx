@@ -19,18 +19,6 @@ export default function Header() {
 
   return (
     <>
-      <a
-        href="https://vertexstudio.example"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="fixed right-2 top-1.5 z-[110] flex select-none items-center gap-1 rounded-full border border-line/70 bg-[color:var(--surface)]/70 px-2.5 py-1 text-[8.5px] uppercase tracking-wider text-bodytext/70 backdrop-blur-sm transition-colors hover:border-gold/60 hover:text-gold sm:right-3 sm:top-2 sm:gap-1.5 sm:px-3 sm:text-[10px]"
-      >
-        <span className="opacity-70">Created by</span>
-        <span className="font-display normal-case tracking-normal text-[9px] text-[color:var(--text)] sm:text-[11px]">
-          Vertex Studio
-        </span>
-      </a>
-
       <header
         className={`fixed inset-x-0 top-0 z-[100] backdrop-blur-md transition-colors ${
           scrolled ? "border-b border-line" : "border-b border-transparent"
