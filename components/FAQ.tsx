@@ -4,8 +4,8 @@ import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/
 
 export default function FAQ() {
   return (
-    <section id="faq" className="bg-[color:var(--surface)] px-8 py-24 md:py-32">
-      <div className="mx-auto max-w-wrap">
+    <section id="faq" className="page-x bg-[color:var(--surface)] py-24 md:py-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mx-auto mb-16 max-w-[640px] text-center">
           <span className="eyebrow justify-center">Frequently asked</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">

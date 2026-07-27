@@ -4,8 +4,8 @@ import { img } from "@/lib/images";
 
 export default function About() {
   return (
-    <section className="section px-8 py-24 md:py-32">
-      <div className="mx-auto grid max-w-wrap grid-cols-1 items-center gap-16 md:grid-cols-[0.9fr_1.1fr]">
+    <section className="page-x py-24 md:py-32">
+      <div className="mx-auto grid w-full max-w-wrap grid-cols-1 items-center gap-16 md:grid-cols-[0.9fr_1.1fr]">
         <Reveal className="relative aspect-[4/5] overflow-hidden rounded-sm border border-line">
           <Image
             src={img("aboutLounge", { w: 900 })}

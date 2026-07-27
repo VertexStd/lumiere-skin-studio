@@ -5,8 +5,8 @@ import { img } from "@/lib/images";
 
 export default function Experts() {
   return (
-    <section id="experts" className="bg-[color:var(--surface)] px-8 py-24 md:py-32">
-      <div className="mx-auto max-w-wrap">
+    <section id="experts" className="page-x bg-[color:var(--surface)] py-24 md:py-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mb-16 max-w-[640px]">
           <span className="eyebrow">Meet our experts</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">
@@ -14,7 +14,7 @@ export default function Experts() {
           </h2>
         </Reveal>
 
-        <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
           {experts.map((e, i) => (
             <Reveal key={e.name} delay={i * 0.08} className="text-center">
               <div className="group relative mb-4.5 aspect-[3/4] overflow-hidden rounded-sm">

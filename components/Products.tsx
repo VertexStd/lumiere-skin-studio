@@ -5,8 +5,8 @@ import { img } from "@/lib/images";
 
 export default function Products() {
   return (
-    <section className="px-8 py-24 md:py-32">
-      <div className="mx-auto max-w-wrap">
+    <section className="page-x py-24 md:py-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mb-16 max-w-[640px]">
           <span className="eyebrow">Skincare products</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">
@@ -14,7 +14,7 @@ export default function Products() {
           </h2>
         </Reveal>
 
-        <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
           {products.map((p, i) => (
             <Reveal key={p.name} delay={i * 0.06} className="overflow-hidden rounded-sm border border-line bg-[color:var(--surface)]">
               <div className="relative aspect-square">

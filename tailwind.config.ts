@@ -14,8 +14,8 @@ const config: Config = {
         goldSoft: "#DCC698",
         sage: "#DDE7E2",
         cream: "#FAF7F2",
-        bodytext: "#374151",
-        line: "#E5E7EB",
+        bodytext: "var(--text-body)",
+        line: "var(--line)",
         success: "#16A34A",
       },
       fontFamily: {

@@ -5,8 +5,8 @@ import { img } from "@/lib/images";
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="px-8 pb-24 md:pb-32">
-      <div className="mx-auto max-w-wrap">
+    <section id="gallery" className="page-x pb-24 md:pb-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mb-16 max-w-[640px]">
           <span className="eyebrow">Inside the studio</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">

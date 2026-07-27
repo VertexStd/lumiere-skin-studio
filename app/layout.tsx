@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 
@@ -21,6 +21,13 @@ export const metadata: Metadata = {
   title: "Lumière Skin Studio — Healthy Skin. Timeless Beauty.",
   description:
     "Lumière Skin Studio is a luxury skincare destination combining medical-grade treatments, advanced skin technology and personalised care. Book your skin consultation today.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

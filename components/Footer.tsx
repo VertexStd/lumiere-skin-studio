@@ -2,9 +2,9 @@ import { ArrowUp, Instagram, Facebook } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-primary px-8 pb-8 pt-20 text-[#EDE9E0] dark:bg-[#0f1114]">
-      <div className="mx-auto max-w-wrap">
-        <div className="mb-14 grid grid-cols-2 gap-12 md:grid-cols-4">
+    <footer className="page-x bg-primary pb-8 pt-20 text-[#EDE9E0] dark:bg-[#0f1114]">
+      <div className="mx-auto w-full max-w-wrap">
+        <div className="mb-14 grid grid-cols-1 gap-10 sm:grid-cols-2 sm:gap-12 md:grid-cols-4">
           <div>
             <div className="mb-3.5 font-display text-2xl text-white">Lumière</div>
             <p className="max-w-[280px] text-sm leading-relaxed text-[#B9B4A8]">

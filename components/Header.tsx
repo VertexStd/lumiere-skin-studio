@@ -37,7 +37,7 @@ export default function Header() {
         }`}
         style={{ background: "var(--nav-bg)" }}
       >
-        <div className="mx-auto flex h-[84px] max-w-wrap items-center justify-between px-8">
+        <div className="page-x mx-auto flex h-[84px] w-full max-w-wrap items-center justify-between">
           <a href="#top" className="flex items-center gap-2.5 font-display text-[22px] text-[color:var(--text)]">
             <svg viewBox="0 0 30 30" className="h-[26px] w-[26px] flex-none">
               <circle cx="15" cy="15" r="9" fill="none" stroke="var(--gold, #C8A96A)" strokeWidth="1" />
@@ -78,12 +78,12 @@ export default function Header() {
       </header>
 
       <div
-        className={`fixed inset-0 top-[84px] z-[99] flex flex-col gap-7 bg-[color:var(--bg)] p-8 transition-all lg:hidden ${
+        className={`page-x fixed inset-0 top-[84px] z-[99] flex flex-col gap-7 bg-[color:var(--bg)] py-8 transition-all lg:hidden ${
           menuOpen ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"
         }`}
       >
         <button
-          className="absolute right-8 top-8"
+          className="absolute right-5 top-8 sm:right-8"
           aria-label="Close menu"
           onClick={() => setMenuOpen(false)}
         >

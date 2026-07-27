@@ -4,8 +4,8 @@ import { beforeAfterItems } from "@/lib/data";
 
 export default function Transformations() {
   return (
-    <section className="bg-[color:var(--surface)] px-8 py-24 md:py-32">
-      <div className="mx-auto max-w-wrap">
+    <section className="page-x bg-[color:var(--surface)] py-24 md:py-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mb-16 max-w-[640px]">
           <span className="eyebrow">Skin transformations</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">

@@ -3,8 +3,8 @@ import { whyChooseUs } from "@/lib/data";
 
 export default function WhyChooseUs() {
   return (
-    <section className="bg-[color:var(--surface)] px-8 py-24 md:py-32">
-      <div className="mx-auto grid max-w-wrap grid-cols-1 items-center gap-16 md:grid-cols-[0.85fr_1.15fr]">
+    <section className="page-x bg-[color:var(--surface)] py-24 md:py-32">
+      <div className="mx-auto grid w-full max-w-wrap grid-cols-1 items-center gap-16 md:grid-cols-[0.85fr_1.15fr]">
         <Reveal className="relative mx-auto aspect-square w-full max-w-[420px]">
           <svg viewBox="0 0 300 300" className="h-full w-full">
             <circle cx="150" cy="150" r="140" fill="none" stroke="#C8A96A" strokeWidth="0.6" opacity="0.5" />

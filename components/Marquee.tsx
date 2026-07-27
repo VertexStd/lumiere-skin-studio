@@ -11,7 +11,7 @@ const items = [
 export default function Marquee() {
   return (
     <div className="overflow-hidden border-y border-line bg-[color:var(--surface)] py-5">
-      <div className="scroll-track flex w-max gap-14 whitespace-nowrap">
+      <div className="scroll-track flex w-max gap-10 pl-5 whitespace-nowrap sm:gap-14 sm:pl-8">
         {[...items, ...items].map((item, i) => (
           <span key={i} className="font-display text-base italic text-bodytext opacity-75">
             {item}

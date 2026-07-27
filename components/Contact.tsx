@@ -53,8 +53,8 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="px-8 py-24 md:py-32">
-      <div className="mx-auto grid max-w-wrap grid-cols-1 gap-16 md:grid-cols-2">
+    <section id="contact" className="page-x py-24 md:py-32">
+      <div className="mx-auto grid w-full max-w-wrap grid-cols-1 gap-16 md:grid-cols-2">
         <Reveal>
           <span className="eyebrow">Book your visit</span>
           <h2 className="mt-3.5 font-display text-[28px] text-[color:var(--text)] sm:text-[36px]">

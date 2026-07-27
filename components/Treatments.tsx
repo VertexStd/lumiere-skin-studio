@@ -20,8 +20,8 @@ export default function Treatments() {
     active === "all" ? treatments : treatments.filter((t) => t.category === active);
 
   return (
-    <section id="treatments" className="px-8 py-24 md:py-32">
-      <div className="mx-auto max-w-wrap">
+    <section id="treatments" className="page-x py-24 md:py-32">
+      <div className="mx-auto w-full max-w-wrap">
         <Reveal className="mb-11 max-w-[640px]">
           <span className="eyebrow">Signature treatments</span>
           <h2 className="mt-3.5 font-display text-[32px] leading-tight text-[color:var(--text)] sm:text-[40px]">
